@@ -1,8 +1,8 @@
 # Cask for the tap rsx-xxx/homebrew-prismix (Casks/prismix.rb).
 # Per release: set `version` and `sha256` (shasum -a 256 Prismix.dmg).
 cask "prismix" do
-  version "0.78.2"
-  sha256 "ece3d8cccd295d83607b887def0a1d1ba351e0aba4df3d3ef1ef842472d4cf90"
+  version "0.79.0"
+  sha256 "27bed48204ccf4f828fabf43988cf93325e5635f9f9a103206b77255a5357954"
 
   url "https://github.com/rsx-xxx/prismix/releases/download/v#{version}/Prismix.dmg"
   name "Prismix"
